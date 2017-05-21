@@ -1,3 +1,1 @@
-
-## How to use
-1. Open command prompt
+To do lists - RESTful API
